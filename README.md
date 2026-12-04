@@ -1,16 +1,89 @@
-# #BuildForSDG Cohort-1 Python Assessment
+# COVID-19 Infection Impact Estimator (Python)
 
-> Build an overly simplified COVID-19 infection impact estimator
+An overly simplified COVID-19 infection impact estimator built for the [#BuildForSDG](https://buildforsdg.andela.com/) 2020 Cohort-1 Python assessment.
 
-This is an eligibility assessment for the 2020 [#BuildforSDG](https://buildforsdg.andela.com/) program
+## What this project does
 
-The assessment empowers me to **attempt** helping society and leaders prepare for the **real big problem** of COVID-19, which is **its impact on lives, health systems, supply chains, and the economy**: 
-> 1.  Too many patients, not enough hospitals and beds. A serious shortage of ventilators, masks and other PPE - if *we don’t practice social distancing*.
-> 2.  Job losses or freezes, low cash flow and low production (even for essentials like food). These and more from too many people being sick, a sizable number dying (including some of the best people in many fields), and many others affected by the impact of losing loved ones or a world operating in slow motion
+The estimator helps model the potential impact of COVID-19 on:
 
-## How To Proceed
+- **Healthcare capacity** — patient load vs. hospital bed and ventilator availability
+- **Economic disruption** — job losses, cash flow constraints, and production impacts
+- **Supply chain strain** — shortages of PPE, masks, and essential medical equipment
 
-### Project Setup & Submission Process
+> The goal is to give leaders and planners a simple tool to think through the cascading effects of widespread infection on lives, health systems, and the economy.
 
-> Go to [this Google Drive](https://drive.google.com/drive/u/0/folders/132af5VHpYX5LDTzqQETThXpDpw6Q6jRv) for guides on [how to setup your project](https://drive.google.com/file/d/1izTv3RdKwJf2V0RsarRc2ULDemKEAC16/view), take the assessment in one of the supported programming languages (Javascript, Python, or PHP), and how to submit your work. Make sure you read the instructions carefully, because missing a step might cost you in the long run.
----
+## Project structure
+
+```
+├── src/
+│   ├── __init__.py
+│   └── estimator.py        # Core estimation logic
+├── tests/
+│   └── test_estimator.py   # Unit tests
+├── pyproject.toml           # Project metadata & tool config
+├── LICENSE
+└── README.md
+```
+
+## Getting started
+
+### Prerequisites
+
+- Python 3.11 or later
+- `pip` and `venv`
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/Chukwuedo/my-covid-19-estimator-py.git
+cd my-covid-19-estimator-py
+
+# Create and activate a virtual environment
+python -m venv .venv
+source .venv/bin/activate
+
+# Install the package in development mode (with dev dependencies)
+pip install -e ".[dev]"
+```
+
+### Running tests
+
+```bash
+pytest
+```
+
+### Linting
+
+```bash
+ruff check .
+ruff format .
+```
+
+## Development
+
+This project uses:
+
+- **Ruff** for linting and formatting
+- **pytest** for testing (with coverage reporting)
+- **setuptools** for packaging (configured via `pyproject.toml`)
+
+```bash
+# Install dev dependencies
+pip install -e ".[dev]"
+
+# Run all checks
+ruff check . && ruff format . && pytest --cov=src
+```
+
+## Contributing
+
+Contributions are welcome! Please feel free to submit issues or pull requests.
+
+## License
+
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+
+## Background
+
+This project originated as an eligibility assessment for the 2020 [#BuildforSDG](https://buildforsdg.andela.com/) program. The assessment challenged participants to build a simplified model addressing the real-world impact of COVID-19 on lives, health systems, supply chains, and the global economy.
